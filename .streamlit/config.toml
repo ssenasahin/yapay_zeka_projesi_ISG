@@ -1,0 +1,3 @@
+[theme]
+# Arayüz koyu renklere göre tasarlandı; işletim sistemi açık temada olsa bile koyu açılsın
+base = "dark"
